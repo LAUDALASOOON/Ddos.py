@@ -366,7 +366,7 @@ def show_help(message):
 💥 /admincmd : Shows All Admin Commands.
 
 Buy From :- @GODCHEATOFFICIAL 
-Official Channel :- https://t.me/+Bz7yCgbYk7RkNzQ9
+Official Channel :- https://t.me/bgmi_aimbot_loader_config_free
 '''
     for handler in bot.message_handlers:
         if hasattr(handler, 'commands'):
